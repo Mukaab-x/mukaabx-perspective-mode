@@ -1,0 +1,126 @@
+/*
+ * Mukaab X — Official Brand Design Tokens
+ * Grounded strictly in the official Brand Identity Guidelines v1.0 (2026).
+ *
+ * Primary Colors (p.12):
+ *   Navy: #012652 | Dark Green (on light): #0E7635 | Light Green (on dark): #22AA55
+ * Supporting Colors (p.13):
+ *   Blue: #1F4E8C | Body Ink: #1B2433 | Muted Gray: #5B6B80 | Fog: #EEF3F8 | Mint: #E7F3EB
+ * Neutral Tints (p.14):
+ *   #F0F2F5 (6%) | #E1E5EA (12%) | #CCD4DC (20%)
+ *
+ * Visual Proportion (p.15): 50% Navy / 30% White / 20% Green
+ * Contrast Rule (p.16): Never use #0E7635 text on #012652; use #22AA55 on #012652.
+ */
+
+:root {
+  /* === Primary Brand Colors (p.12) === */
+  --color-navy: #012652;
+  --color-green: #0e7635;
+  --color-light-green: #22aa55;
+
+  /* === Supporting Brand Colors (p.13) === */
+  --color-blue: #1f4e8c;
+  --color-ink: #1b2433;
+  --color-slate: #5b6b80;
+  --color-fog: #eef3f8;
+  --color-mint: #e7f3eb;
+  --color-white: #ffffff;
+
+  /* === Official Light Navy Tints for Hairlines & Dividers (p.14) === */
+  --color-tint-6: #f0f2f5;
+  --color-tint-12: #e1e5ea;
+  --color-tint-20: #ccd4dc;
+  --color-green-tint-12: #e2efe7;
+  --color-green-tint-20: #cfe4d7;
+
+  /* === Derived Translucency Helpers (Official Palette Only) === */
+  --navy-shadow-sm: color-mix(in srgb, var(--color-navy) 7%, transparent);
+  --navy-shadow-md: color-mix(in srgb, var(--color-navy) 14%, transparent);
+  --navy-border-subtle: var(--color-tint-12);
+  --navy-border-strong: var(--color-tint-20);
+  --white-border-subtle: color-mix(in srgb, var(--color-white) 16%, transparent);
+  --green-ring-soft: color-mix(in srgb, var(--color-green) 22%, transparent);
+
+  /* === Semantic Surface & Text Aliases === */
+  --surface-canvas: var(--color-fog);
+  --surface-primary: var(--color-white);
+  --surface-navy: var(--color-navy);
+  --surface-navy-elevated: var(--color-blue);
+  --surface-mint: var(--color-mint);
+  --surface-green: var(--color-green);
+
+  --text-primary: var(--color-navy);
+  --text-body: var(--color-ink);
+  --text-muted: var(--color-slate);
+  --text-secondary: var(--color-blue);
+  --text-on-navy: var(--color-white);
+  --text-on-navy-muted: var(--color-fog);
+  --text-accent-light: var(--color-green);
+  --text-accent-dark: var(--color-light-green);
+
+  --border-light: var(--color-tint-12);
+  --border-strong: var(--color-tint-20);
+  --border-on-navy: var(--white-border-subtle);
+  --border-accent: var(--color-green);
+
+  --focus-ring: var(--color-light-green);
+
+  /* === Typography (Readex Pro for Arabic & English — p.18-19) === */
+  --font-sans: 'Readex Pro', system-ui, -apple-system, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.5rem, 2.4vw, 2rem);
+  --text-display: clamp(2rem, 3.8vw, 3.125rem);
+
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --leading-tight: 1.24;
+  --leading-base: 1.65;
+  --leading-arabic: 1.82;
+
+  /* === Spacing Scale (4px / 8px Geometric Grid) === */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* === Geometric Radii (Rounded corners matching official brand book) === */
+  --radius-none: 0;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* === Layout & Z-Index Layers === */
+  --container-max: 1180px;
+  --header-height: 4.5rem;
+
+  --z-base: 1;
+  --z-scene: 10;
+  --z-hud: 20;
+  --z-header: 30;
+  --z-panel: 40;
+  --z-overlay: 50;
+
+  /* === Calm Corporate Motion === */
+  --ease-out-cube: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+  --duration-slow: 380ms;
+}
